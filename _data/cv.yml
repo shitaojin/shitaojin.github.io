@@ -21,8 +21,8 @@ cv:
   sections:
     Profile:
       - bullet: "PhD candidate in Architecture at Tongji University and visiting PhD researcher at The University of Melbourne, working across architectural programming, collective intelligence, megaproject governance, and AI-supported design education."
-      - bullet: "Author of 24 published papers, including 20 peer-reviewed journal articles and 4 published conference papers."
-      - bullet: "Research record includes 16 first- or corresponding-author peer-reviewed journal articles, 390 Google Scholar citations, h-index / i10-index of 9 / 8, and 229 verified peer reviews."
+      - bullet: "Author or co-author of 21 peer-reviewed journal articles (including online proofs) and 4 published conference papers."
+      - bullet: "Research record includes 16 first- or corresponding-author peer-reviewed journal articles. November 2026 snapshot: 390 Google Scholar citations, h-index / i10-index of 9 / 8, and 229 verified peer reviews."
       - bullet: "Open to academic, postdoctoral, and research-oriented opportunities in intelligent construction, innovative management, smart cities, and AI-enabled built-environment research."
 
     Research Themes:
@@ -71,6 +71,9 @@ cv:
           <strong>The University of Melbourne, Melbourne, Australia.</strong> Visiting PhD Researcher, Department of Infrastructure Engineering, Faculty of Engineering and Information Technology, Sep. 2025 to present. Conducting joint PhD research on value management, stakeholder coordination, and complexity governance in megaprojects under the guidance of A/Prof Felix Kin Peng Hui and A/Prof Paulo Vaz Serra.
 
     Publications:
+      - date: 2026
+        summary: >-
+          Zhang, T., <strong>Jin, S.</strong>, Miao, X., &amp; Tu, H. (2026). <a href="https://doi.org/10.1016/j.buildenv.2026.115714">Extending POE through multisource explainable predictive evaluation: Evidence from university library reading rooms in Shanghai</a>. <em>Building and Environment</em>, article 115714. Available online December 13, 2026 (in press, journal pre-proof).
       - date: 2026
         summary: >-
           <strong>Jin, S.*</strong> (2026). <a href="https://doi.org/10.1061/JCEMD4.COENG-17561">Dynamics and influences analysis of public concerns in mega construction projects: An integrated topic and sentiment modeling approach</a>. <em>Journal of Construction Engineering and Management, 152</em>(8), 04026104.
@@ -139,10 +142,14 @@ cv:
           Deng, Y., &amp; <strong>Jin, S.*</strong> (2026). <a href="https://doi.org/10.1061/9780784486979.065">Collective intelligence for architectural programming in mega transportation projects: Multi-agent simulation and optimization</a>. In <em>Construction Research Congress 2026</em> (pp. 675-685). American Society of Civil Engineers.
       - date: 2026
         summary: >-
-          <strong>Jin, S.*</strong>, Deng, Y., &amp; Tu, H. (2026). <a href="https://papers.cumincad.org/data/works/att/caadria2026_268.pdf">Collective intelligence in architectural programming: Multi-agent reinforcement learning for optimization in mega transportation projects</a>. In <em>Proceedings of the 31st International Conference of the Association for Computer-Aided Architectural Design Research in Asia (CAADRIA)</em> (Vol. 1, pp. 693-702).
+          <strong>Jin, S.*</strong>, Deng, Y., &amp; Tu, H. (2026). <a href="https://doi.org/10.52842/conf.caadria.2026.1.693">Collective intelligence in architectural programming: Multi-agent reinforcement learning for optimization in mega transportation projects</a>. In <em>Proceedings of the 31st International Conference of the Association for Computer-Aided Architectural Design Research in Asia (CAADRIA)</em> (Vol. 1, pp. 693-702).
       - date: 2024
         summary: >-
           <strong>Jin, S.*</strong>, Deng, Y., &amp; Tu, H. (2024). <a href="https://doi.org/10.47472/C6qUucJ8">Reprogramming urban communities: Enhancing children's well-being through a value-based programming approach in inclusive planning and design</a>. In <em>Proceedings of the 60th ISOCARP World Planning Congress</em>, Siena, Italy.
+
+    Accepted Conference Paper:
+      - bullet: >-
+          <em>From Multi-Stakeholder Collective Decision-Making to Architectural Programming Diagrams: A Translation Framework for Mega Transportation Projects</em>. <a href="https://www.caadria2027.org/">CAADRIA 2027</a>. Full paper accepted with revisions; not yet published.
 
     Teaching:
       - bullet: >-
@@ -153,6 +160,8 @@ cv:
           <strong>Teaching and mentoring areas.</strong> Architectural programming; AI for architectural design; construction/project management; research methods; evidence-based design; post-occupancy evaluation; and team-based studio mentoring from ambiguous problem contexts to structured briefs and final presentations.
 
     Awards and Scholarships:
+      - bullet: "National Scholarship for PhD Students, Ministry of Education of the P.R.C., 2026."
+      - bullet: "Outstanding Student, Tongji University, 2026."
       - bullet: "National Scholarship for PhD Students, Ministry of Education of the P.R.C., 2025."
       - bullet: "Outstanding Student, Tongji University, 2025."
       - bullet: "National Scholarship for PhD Students, Ministry of Education of the P.R.C., 2024."
@@ -168,7 +177,7 @@ cv:
 
     Academic Service:
       - bullet: >-
-          <strong>Verified peer reviewer, Web of Science / Publons / ORCID, 2024 to present.</strong> Web of Science records 229 verified peer reviews; linked ORCID records document review activity across 16 international journals.
+          <strong>Verified peer reviewer, Web of Science / Publons / ORCID, 2024 to present.</strong> The November 2026 Web of Science snapshot records 229 verified peer reviews; linked ORCID records document review activity across 16 international journals.
       - bullet: >-
           Verified review venues include <em>Engineering, Construction and Architectural Management</em>, <em>Buildings</em>, <em>Sustainability</em>, <em>SAGE Open</em>, <em>Geocarto International</em>, <em>Systems</em>, <em>Applied Sciences</em>, <em>Journal of Construction Engineering and Management</em>, <em>PLOS One</em>, <em>Computer Applications in Engineering Education</em>, <em>Transportation Research Interdisciplinary Perspectives</em>, <em>Transactions in GIS</em>, <em>Heritage</em>, <em>Journal of Asian Architecture and Building Engineering</em>, <em>Journal of Safety Research</em>, and <em>Acta Psychologica</em>.
       - bullet: "WoS Core Collection author metrics include 18 indexed publications, WoS h-index 7, 135 times cited (108 excluding self-citations), and 116 citing articles (103 excluding self-citations)."

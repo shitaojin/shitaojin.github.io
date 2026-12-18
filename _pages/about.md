@@ -38,19 +38,19 @@ In addition to research, I have architectural practice and project management ex
 <div class="profile-metrics">
   <div class="metric-card">
     <strong>{{ site.data.scholar.citations | default: 390 }}</strong>
-    <span>Google Scholar citations</span>
+    <span>Google Scholar citations ({{ site.data.scholar.updated | date: '%b %Y' }})</span>
   </div>
   <div class="metric-card">
     <strong>{{ site.data.scholar.h_index | default: 9 }} / {{ site.data.scholar.i10_index | default: 8 }}</strong>
     <span>h-index / i10-index</span>
   </div>
   <div class="metric-card">
-    <strong>20 / 4</strong>
-    <span>journal papers / conference papers</span>
+    <strong>21 / 4</strong>
+    <span>journal articles (including online proofs) / published conference papers</span>
   </div>
   <div class="metric-card">
     <strong>229</strong>
-    <span>verified peer reviews</span>
+    <span>verified peer reviews (Nov 2026)</span>
   </div>
 </div>
 
@@ -69,7 +69,7 @@ I am interested in academic, postdoctoral, and research-oriented opportunities f
   </div>
   <div class="highlight-card">
     <strong>Verified peer review</strong>
-    <span>Recognized reviewer on Web of Science, with 229 verified reviews across 16 international journals.</span>
+    <span>Recognized reviewer on Web of Science, with 229 verified reviews across 16 international journals in the November 2026 snapshot.</span>
   </div>
   <div class="highlight-card">
     <strong>Publication venues</strong>
@@ -84,6 +84,14 @@ I am interested in academic, postdoctoral, and research-oriented opportunities f
     <tbody>
       <tr class="news-year-row">
         <th colspan="2">2026</th>
+      </tr>
+      <tr>
+        <th>Dec 13, 2026</th>
+        <td>Our article, <a href="https://doi.org/10.1016/j.buildenv.2026.115714">Extending POE through multisource explainable predictive evaluation: Evidence from university library reading rooms in Shanghai</a>, is available online in <em>Building and Environment</em> as a journal pre-proof.</td>
+      </tr>
+      <tr>
+        <th>Dec 2026</th>
+        <td>Our full paper, <em>From Multi-Stakeholder Collective Decision-Making to Architectural Programming Diagrams: A Translation Framework for Mega Transportation Projects</em>, was accepted with revisions for <a href="https://www.caadria2027.org/">CAADRIA 2027</a>. The paper is not yet published.</td>
       </tr>
       <tr>
         <th>Nov 21, 2026</th>

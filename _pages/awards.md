@@ -9,6 +9,14 @@ nav_order: 3
 
 <ul class="awards-list awards-list-full">
   <li>
+    <span class="award-year">2026</span>
+    <span><strong>National Scholarship</strong>, Ministry of Education of the PRC</span>
+  </li>
+  <li>
+    <span class="award-year">2026</span>
+    <span><strong>Outstanding Student</strong>, Tongji University</span>
+  </li>
+  <li>
     <span class="award-year">2025</span>
     <span><strong>National Scholarship</strong>, Ministry of Education of the PRC</span>
   </li>
