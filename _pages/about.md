@@ -37,11 +37,11 @@ In addition to research, I have architectural practice and project management ex
 
 <div class="profile-metrics">
   <div class="metric-card">
-    <strong>{{ site.data.scholar.citations | default: 390 }}</strong>
-    <span>Google Scholar citations ({{ site.data.scholar.updated | date: '%b %Y' }})</span>
+    <strong>{{ site.data.scholar.citations | default: 405 }}</strong>
+    <span>Google Scholar citations ({{ site.data.scholar.updated | date: '%d %b %Y' }})</span>
   </div>
   <div class="metric-card">
-    <strong>{{ site.data.scholar.h_index | default: 9 }} / {{ site.data.scholar.i10_index | default: 8 }}</strong>
+    <strong>{{ site.data.scholar.h_index | default: 10 }} / {{ site.data.scholar.i10_index | default: 10 }}</strong>
     <span>h-index / i10-index</span>
   </div>
   <div class="metric-card">
