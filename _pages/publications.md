@@ -20,9 +20,6 @@ nav_order: 4
   </div>
 </div>
 
-## Accepted conference paper
-*From Multi-Stakeholder Collective Decision-Making to Architectural Programming Diagrams: A Translation Framework for Mega Transportation Projects*. [CAADRIA 2027](https://www.caadria2027.org/). Full paper accepted with revisions; not yet published.
-
 {% include bib_search.liquid %}
 
 <div class="publications">

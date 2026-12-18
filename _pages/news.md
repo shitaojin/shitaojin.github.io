@@ -14,11 +14,7 @@ nav_order: 2
       </tr>
       <tr>
         <th>Dec 13, 2026</th>
-        <td>Our article, <a href="https://doi.org/10.1016/j.buildenv.2026.115714">Extending POE through multisource explainable predictive evaluation: Evidence from university library reading rooms in Shanghai</a>, is available online in <em>Building and Environment</em> as a journal pre-proof.</td>
-      </tr>
-      <tr>
-        <th>Dec 2026</th>
-        <td>Our full paper, <em>From Multi-Stakeholder Collective Decision-Making to Architectural Programming Diagrams: A Translation Framework for Mega Transportation Projects</em>, was accepted with revisions for <a href="https://www.caadria2027.org/">CAADRIA 2027</a>. The paper is not yet published.</td>
+        <td>Our article, <a href="https://doi.org/10.1016/j.buildenv.2026.115714">Extending POE through multisource explainable predictive evaluation</a>, in collaboration with my colleagues, is now online in <a href="https://www.sciencedirect.com/journal/building-and-environment"><em>Building and Environment</em></a>.</td>
       </tr>
       <tr>
         <th>Nov 21, 2026</th>
@@ -171,3 +167,8 @@ nav_order: 2
     </tbody>
   </table>
 </div>
+
+{% comment %}
+CAADRIA 2027 news draft. Publish only after the presentation is confirmed to have taken place.
+I delivered an invited presentation at the 32nd International Conference on CAADRIA, XJTLU, Suzhou, Jiangsu, China.
+{% endcomment %}
